@@ -17,7 +17,7 @@ Kitap İşlemleri: Yeni kitap ekleme, kitap silme, bilgilerini güncelleme ve ki
 Ödünç Alma ve İade: Üyelere kitap ödünç verme, teslim tarihi takibi ve kitap iade alma.
 Listeleme:Mevcut kitapları, ödünçte olan kitapları ve kayıtlı üyeleri listeleme.
 
-🛠️ Kullanılan Teknolojiler ve Kavramlar
+Kullanılan Teknolojiler ve Kavramlar
 Programlama Dili: Java
 Mimari Yaklaşım: Nesne Tabanlı Programlama (Encapsulation, Inheritance, Polymorphism, Abstraction)
 Arayüz / Veri Saklama: Java Swing 
